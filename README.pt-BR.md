@@ -8,6 +8,19 @@
 
 **⬇️ O jeito mais fácil:** baixe o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, abra e clique em **Instalar** no Acervo. Ele cuida do FFmpeg e das atualizações, e não precisa de Python. Se o Windows avisar, clique em **Mais informações ▸ Executar assim mesmo**. [Conheça o EternalTools](https://github.com/EternalTools/EternalTools).
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/demo.gif" alt="O EternalAcervo mostra os discos e lê a ficha de um remux direto do MKV" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/discos.png"><img src="docs/discos.png" alt="Discos digitalizados" title="Discos digitalizados" width="380"></a>
+  <a href="docs/mkv.png"><img src="docs/mkv.png" alt="Ficha preenchida pelo próprio MKV" title="Ficha preenchida pelo próprio MKV" width="380"></a>
+</p>
+
+<sub>Nas imagens: <i>Viagem à Lua</i> (Georges Méliès, 1902) e música brasileira gravada entre 1902 e 1914 (Internet Archive), em domínio público.</sub>
+<!-- /imagens -->
+
 Da família **EternalTools** (EternalDub, EternalCut, EternalFanEdit, EternalRemux, EternalSite, Ambário).
 
 **Idioma:** português ou inglês, em **Ajustes ▸ Idioma**. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).

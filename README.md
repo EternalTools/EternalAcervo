@@ -10,6 +10,19 @@
 
 🇧🇷 **[Leia em português](README.pt-BR.md)** (full documentation)
 
+<!-- imagens -->
+<p align="center">
+  <img src="docs/en/demo.gif" alt="EternalAcervo shows the records and reads a remux entry straight from the MKV" width="760">
+</p>
+
+<p align="center">
+  <a href="docs/en/discos.png"><img src="docs/en/discos.png" alt="Digitized records" title="Digitized records" width="380"></a>
+  <a href="docs/en/mkv.png"><img src="docs/en/mkv.png" alt="Entry filled in from the MKV itself" title="Entry filled in from the MKV itself" width="380"></a>
+</p>
+
+<sub>In the pictures: <i>A Trip to the Moon</i> (Georges Méliès, 1902) and Brazilian music recorded between 1902 and 1914 (Internet Archive), in the public domain.</sub>
+<!-- /imagens -->
+
 Part of the **EternalTools** family. The interface is available in English and Portuguese (**Settings ▸ Idioma / Language**).
 
 - **To run it from source:** double-click `Iniciar_EternalAcervo.bat`, or build the .exe with `Gerar_EXE.bat`.
