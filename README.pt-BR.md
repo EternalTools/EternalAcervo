@@ -6,6 +6,8 @@
 
 > O **Acervo** (o tracker de digitalizações, fitas VHS, BDRemuxes e vídeos recuperados) como programa do computador: a mesma tela do site, mas os dados ficam numa **pasta do PC**, com backup automático todo dia, e a ficha do remux se preenche sozinha lendo o **MKV**.
 
+**⬇️ O jeito mais fácil:** baixe o **[EternalTools-Instalador.exe](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe)**, abra e clique em **Instalar** no Acervo. Ele cuida do FFmpeg e das atualizações, e não precisa de Python. Se o Windows avisar, clique em **Mais informações ▸ Executar assim mesmo**. [Conheça o EternalTools](https://github.com/EternalTools/EternalTools).
+
 Da família **EternalTools** (EternalDub, EternalCut, EternalFanEdit, EternalRemux, EternalSite, Ambário).
 
 **Idioma:** português ou inglês, em **Ajustes ▸ Idioma**. A escolha vale para todas as ferramentas EternalTools (o EternalDub e o EternalSite têm a opção deles).
@@ -14,7 +16,7 @@ Da família **EternalTools** (EternalDub, EternalCut, EternalFanEdit, EternalRem
 
 ## Como abrir
 
-- **Pelo EternalTools:** o canal **Acervo** aparece junto com as outras ferramentas (com o EternalTools 1.3; nas versões antigas ele aparece como canal genérico).
+- **Pelo EternalTools (o mais fácil):** baixe o [instalador](https://github.com/EternalTools/EternalTools/releases/latest/download/EternalTools-Instalador.exe) e clique em **Instalar** no canal **Acervo**.
 - **Pelo código:** dois cliques em `Iniciar_EternalAcervo.bat`. Na primeira vez ele instala o **pywebview** (a janela do app — o mesmo do Ambário). **Não usa o PySide6.**
 - **Como programa:** dois cliques em `Gerar_EXE.bat`; depois use `dist\EternalAcervo\EternalAcervo.exe`.
 
