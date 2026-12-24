@@ -1,0 +1,2 @@
+# a janela própria do app (usa o WebView2 do Windows, o motor do Edge) - o mesmo do Ambário
+pywebview>=5.0
